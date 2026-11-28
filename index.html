@@ -95,12 +95,12 @@
   <h2 id="orbTitle" data-i18n="panelTitle">Orbital</h2>
   <p class="sub" id="orbSub" data-i18n="panelSub">Each cloud is sampled from the real hydrogen wavefunction. Blue and red are the two signs of the wavefunction, not two different electrons.</p>
   <div class="orbitals" id="orbitals" role="group" aria-label="Orbitals">
-    <button class="orb" data-orb="1s" aria-pressed="true">1s</button>
+    <button class="orb" data-orb="1s" aria-pressed="false">1s</button>
     <button class="orb" data-orb="2s" aria-pressed="false">2s</button>
     <button class="orb" data-orb="2p" aria-pressed="false">2p</button>
     <button class="orb" data-orb="3s" aria-pressed="false">3s</button>
     <button class="orb" data-orb="3p" aria-pressed="false">3p</button>
-    <button class="orb" data-orb="3dz2" aria-pressed="false">3d z²</button>
+    <button class="orb" data-orb="3dz2" aria-pressed="true">3d z²</button>
     <button class="orb" data-orb="3dxy" aria-pressed="false">3d xy</button>
     <button class="orb" data-orb="4f" aria-pressed="false">4f</button>
   </div>
@@ -300,7 +300,7 @@ function sampleCloud(key, n, seed){
 }
 
 /* ---------- scene ---------- */
-const state = { orb:'1s', points:60000, size:1.2, spin:true, slice:false };
+const state = { orb:'3dz2', points:60000, size:1.2, spin:true, slice:false };
 const canvas = document.getElementById('stage');
 let renderer;
 try{ renderer = new THREE.WebGLRenderer({canvas, antialias:true, powerPreference:'high-performance'}); }
